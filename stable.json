@@ -1,0 +1,199 @@
+{
+  "audience": {
+    "type": "whitelist"
+  },
+  "channel": "stable",
+  "kind": "angelic-update",
+  "packages": [
+    {
+      "base": null,
+      "payload": [
+        {
+          "critical": false,
+          "kind": "apk",
+          "name": "M1DFL2INTL_HM1.020600.00.221226_Help_153.apk",
+          "package": "com.chery.help",
+          "sha256": "4b9a12d245b0b11f1d91bf74c6dce0da37d8c371cd7cc7d42f0e5bf4c88b62e6",
+          "shared_user_id": "android.uid.system",
+          "size": 30090201,
+          "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_Help_153.apk",
+          "version_code": 153
+        },
+        {
+          "critical": true,
+          "kind": "apk",
+          "name": "M1DFL2INTL_HM1.020600.00.221226_Settings_241.apk",
+          "package": "com.chery.settings",
+          "sha256": "3ad84cd2022a9d86da4a9e7cf96311a78008a7485150852965f82e6fa37df46b",
+          "shared_user_id": "android.uid.system",
+          "size": 32158225,
+          "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_Settings_241.apk",
+          "version_code": 241
+        },
+        {
+          "critical": false,
+          "kind": "apk",
+          "name": "M1DFL2INTL_HM1.020600.00.221226_HVAC_205.apk",
+          "package": "com.chery.hvac",
+          "sha256": "c6db89deadb6d7238c09c630a9a97a30a6ea51160f9c58f18356dd51a298bbe0",
+          "shared_user_id": "android.uid.system",
+          "size": 24609252,
+          "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_HVAC_205.apk",
+          "version_code": 205
+        },
+        {
+          "critical": false,
+          "kind": "apk",
+          "name": "M1DFL2INTL_HM1.020600.00.221226_Launcher_211.apk",
+          "package": "com.chery.launcher",
+          "sha256": "920e98d34be244ec10c8f572d29ef5ace9363da084f871afc8e4be0b4de59c98",
+          "shared_user_id": "android.uid.system",
+          "size": 14657071,
+          "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_Launcher_211.apk",
+          "version_code": 211
+        },
+        {
+          "critical": false,
+          "kind": "apk",
+          "name": "M1DFL2INTL_HM1.020600.00.221226_Media_250.apk",
+          "package": "com.chery.media",
+          "sha256": "8bc7c7e14532cc23ef18b3fbb1589d18652d92755c2bbaa2e3b5d30a642e33e2",
+          "shared_user_id": "android.uid.system",
+          "size": 12453545,
+          "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_Media_250.apk",
+          "version_code": 250
+        },
+        {
+          "critical": false,
+          "kind": "apk",
+          "name": "M1DFL2INTL_HM1.020600.00.221226_Dialer_169.apk",
+          "package": "com.chery.dialer",
+          "sha256": "f803d10ee50f44a984136fce2be7c5d79bd442ec7ea13e9e443c003df9a12063",
+          "shared_user_id": "",
+          "size": 12551477,
+          "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_Dialer_169.apk",
+          "version_code": 169
+        },
+        {
+          "critical": false,
+          "kind": "apk",
+          "name": "M1DFL2INTL_HM1.020600.00.221226_AndroidAuto_138.apk",
+          "package": "com.chery.androidauto",
+          "sha256": "f96fcd16d10a3599e6991f5a0a91593e09fe94efe91d78f83068ce081d022797",
+          "shared_user_id": "android.uid.system",
+          "size": 6231246,
+          "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_AndroidAuto_138.apk",
+          "version_code": 138
+        },
+        {
+          "critical": false,
+          "kind": "apk",
+          "name": "M1DFL2INTL_HM1.020600.00.221226_MultiFunc_207.apk",
+          "package": "com.chery.multifunc",
+          "sha256": "48200ffff5e6fbc104010e72997e4f79b4ad4406fb05fb5499702de03d1f28e9",
+          "shared_user_id": "android.uid.system",
+          "size": 4718658,
+          "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_MultiFunc_207.apk",
+          "version_code": 207
+        },
+        {
+          "critical": false,
+          "kind": "apk",
+          "name": "M1DFL2INTL_HM1.020600.00.221226_Wallpaper_116.apk",
+          "package": "com.chery.wallpaper",
+          "sha256": "0da41cbe46bf48bad801bd7482c91a17c421fa2bfbed55471cee909a41516b80",
+          "shared_user_id": "android.uid.system",
+          "size": 9280091,
+          "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_Wallpaper_116.apk",
+          "version_code": 116
+        },
+        {
+          "critical": false,
+          "kind": "apk",
+          "name": "M1DFL2INTL_HM1.020600.00.221226_BT_248.apk",
+          "package": "com.chery.bt",
+          "sha256": "dc9b5a05aa11e650c4b94710a6d9750499a0b4a01c66e54e32626b1a2ec92f46",
+          "shared_user_id": "android.uid.bluetooth",
+          "size": 1258862,
+          "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_BT_248.apk",
+          "version_code": 248
+        },
+        {
+          "critical": false,
+          "kind": "apk",
+          "name": "M1DFL2INTL_HM1.020600.00.221226_CarPlay_158.apk",
+          "package": "com.amwin.carplay.app",
+          "sha256": "25a04bcd1b2e7e9b2d5119fac856129a9486aa5e216045b93135b80383ab20a8",
+          "shared_user_id": "android.uid.system",
+          "size": 522311,
+          "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_CarPlay_158.apk",
+          "version_code": 158
+        },
+        {
+          "critical": true,
+          "kind": "apk",
+          "name": "M1DFL2INTL_HM1.020600.00.221226_SystemUI_169.apk",
+          "package": "com.chery.systemui",
+          "sha256": "34aa5d60d3797b6d08d2d3f5aa551661cd87ee784a8e4adc77ba0ae90493b6f2",
+          "shared_user_id": "android.uid.system",
+          "size": 7267792,
+          "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_SystemUI_169.apk",
+          "version_code": 169
+        },
+        {
+          "critical": true,
+          "kind": "apk",
+          "name": "M1DFL2INTL_HM1.020600.00.221226_CarService_231.apk",
+          "package": "com.yfve.avn",
+          "sha256": "fea2733c8593302bfec4ae111c7f858022948f3774577b28be5b502e055fab3a",
+          "shared_user_id": "android.uid.system",
+          "size": 3977641,
+          "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_CarService_231.apk",
+          "version_code": 231
+        },
+        {
+          "critical": true,
+          "kind": "apk",
+          "name": "M1DFL2INTL_HM1.020600.00.221226_Property_179.apk",
+          "package": "com.chery.property",
+          "sha256": "77e0d0588404999e049cfc316317831fe821e2c6bd0e8173307612d5c4a954d4",
+          "shared_user_id": "android.uid.system",
+          "size": 10549955,
+          "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_Property_179.apk",
+          "version_code": 179
+        },
+        {
+          "critical": true,
+          "kind": "apk",
+          "name": "M1DFL2INTL_HM1.020600.00.221226_Update_183.apk",
+          "package": "com.chery.update",
+          "sha256": "338b6613e0331db2b334242da6d1ce1e345a52f1214f555cc679fef674de2883",
+          "shared_user_id": "android.uid.system",
+          "size": 11821187,
+          "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_Update_183.apk",
+          "version_code": 183
+        }
+      ],
+      "sha256": "1b72c3db62a66d3c6176a21279ae2d59231434ebf3a9001c101c9c939ebb730f",
+      "size": 182150326,
+      "type": "full",
+      "url": "https://github.com/pluggcord-oss/angelic-updates/releases/download/v2.0.1-20001/angelic-2.0.1-20001-full.zip"
+    }
+  ],
+  "release": {
+    "build_id": "2b6332290825aa",
+    "changelog": [
+      "Angelic Upgrade 2.0.1"
+    ],
+    "min_agent": 1,
+    "models": [
+      "M1DFL2_INTL"
+    ],
+    "previous_build_id": null,
+    "published_at": "2026-12-30T01:50:38Z",
+    "release_seq": 20001,
+    "train": "161",
+    "version": "2.0.1"
+  },
+  "schema": 1
+}
