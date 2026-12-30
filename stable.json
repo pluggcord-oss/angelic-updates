@@ -13,7 +13,7 @@
           "kind": "apk",
           "name": "M1DFL2INTL_HM1.020600.00.221226_Help_153.apk",
           "package": "com.chery.help",
-          "sha256": "4b9a12d245b0b11f1d91bf74c6dce0da37d8c371cd7cc7d42f0e5bf4c88b62e6",
+          "sha256": "e7a96f45f5294267c4304c75608862c72ea2ae3e65afb7a6d774283fb5f1862a",
           "shared_user_id": "android.uid.system",
           "size": 30090201,
           "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_Help_153.apk",
@@ -24,7 +24,7 @@
           "kind": "apk",
           "name": "M1DFL2INTL_HM1.020600.00.221226_Settings_241.apk",
           "package": "com.chery.settings",
-          "sha256": "3ad84cd2022a9d86da4a9e7cf96311a78008a7485150852965f82e6fa37df46b",
+          "sha256": "01a4e53c42bb07134ccf57b3a087401ec118f5b9b7debada4f7d8112dfd963bf",
           "shared_user_id": "android.uid.system",
           "size": 32158225,
           "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_Settings_241.apk",
@@ -35,9 +35,9 @@
           "kind": "apk",
           "name": "M1DFL2INTL_HM1.020600.00.221226_HVAC_205.apk",
           "package": "com.chery.hvac",
-          "sha256": "c6db89deadb6d7238c09c630a9a97a30a6ea51160f9c58f18356dd51a298bbe0",
+          "sha256": "d68fc48f1e11267968f8314fd62a29227b29ad959e00bf9212000ebadc9d17d6",
           "shared_user_id": "android.uid.system",
-          "size": 24609252,
+          "size": 24613348,
           "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_HVAC_205.apk",
           "version_code": 205
         },
@@ -46,7 +46,7 @@
           "kind": "apk",
           "name": "M1DFL2INTL_HM1.020600.00.221226_Launcher_211.apk",
           "package": "com.chery.launcher",
-          "sha256": "920e98d34be244ec10c8f572d29ef5ace9363da084f871afc8e4be0b4de59c98",
+          "sha256": "f075762a3a4190d8608c304657dd83efa400d78dc70886e0cfa657231eaef608",
           "shared_user_id": "android.uid.system",
           "size": 14657071,
           "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_Launcher_211.apk",
@@ -57,7 +57,7 @@
           "kind": "apk",
           "name": "M1DFL2INTL_HM1.020600.00.221226_Media_250.apk",
           "package": "com.chery.media",
-          "sha256": "8bc7c7e14532cc23ef18b3fbb1589d18652d92755c2bbaa2e3b5d30a642e33e2",
+          "sha256": "c111a385ae3eac48dd205bf07daf6b7bb8a16d3027060866ec27a392f92ea769",
           "shared_user_id": "android.uid.system",
           "size": 12453545,
           "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_Media_250.apk",
@@ -68,7 +68,7 @@
           "kind": "apk",
           "name": "M1DFL2INTL_HM1.020600.00.221226_Dialer_169.apk",
           "package": "com.chery.dialer",
-          "sha256": "f803d10ee50f44a984136fce2be7c5d79bd442ec7ea13e9e443c003df9a12063",
+          "sha256": "6fb87d1a33a4567a642d64bed7772f80fcb4e02d696768b22e5b17b72620b7bb",
           "shared_user_id": "",
           "size": 12551477,
           "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_Dialer_169.apk",
@@ -90,7 +90,7 @@
           "kind": "apk",
           "name": "M1DFL2INTL_HM1.020600.00.221226_MultiFunc_207.apk",
           "package": "com.chery.multifunc",
-          "sha256": "48200ffff5e6fbc104010e72997e4f79b4ad4406fb05fb5499702de03d1f28e9",
+          "sha256": "0eed37fe6832444d974c5363d2302d837491fb46846e86c8327b347494609b1e",
           "shared_user_id": "android.uid.system",
           "size": 4718658,
           "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_MultiFunc_207.apk",
@@ -101,7 +101,7 @@
           "kind": "apk",
           "name": "M1DFL2INTL_HM1.020600.00.221226_Wallpaper_116.apk",
           "package": "com.chery.wallpaper",
-          "sha256": "0da41cbe46bf48bad801bd7482c91a17c421fa2bfbed55471cee909a41516b80",
+          "sha256": "fea8cef032f346ae94a2a8966ce4790491b037f4e306b3ae31171b0847771f11",
           "shared_user_id": "android.uid.system",
           "size": 9280091,
           "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_Wallpaper_116.apk",
@@ -134,7 +134,7 @@
           "kind": "apk",
           "name": "M1DFL2INTL_HM1.020600.00.221226_SystemUI_169.apk",
           "package": "com.chery.systemui",
-          "sha256": "34aa5d60d3797b6d08d2d3f5aa551661cd87ee784a8e4adc77ba0ae90493b6f2",
+          "sha256": "2db9568d3925b2ac3e34c8e059e3ffbff4ac57405d26bf630c40920ddfa97bad",
           "shared_user_id": "android.uid.system",
           "size": 7267792,
           "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_SystemUI_169.apk",
@@ -167,33 +167,36 @@
           "kind": "apk",
           "name": "M1DFL2INTL_HM1.020600.00.221226_Update_183.apk",
           "package": "com.chery.update",
-          "sha256": "338b6613e0331db2b334242da6d1ce1e345a52f1214f555cc679fef674de2883",
+          "sha256": "39ef2c9e6aeb4b081edbee7934af342f5765c7ff6bb10af6940eb7dfe0f71b6f",
           "shared_user_id": "android.uid.system",
           "size": 11821187,
           "target": "/system/app/M1DFL2INTL_HM1.020600.00.221226_Update_183.apk",
           "version_code": 183
         }
       ],
-      "sha256": "1b72c3db62a66d3c6176a21279ae2d59231434ebf3a9001c101c9c939ebb730f",
-      "size": 182150326,
+      "sha256": "1045fa98a1af618b843308b304cb4ee0d267afc03acacb27bda47715d643df1d",
+      "size": 182154422,
       "type": "full",
-      "url": "https://github.com/pluggcord-oss/angelic-updates/releases/download/v2.0.1-20001/angelic-2.0.1-20001-full.zip"
+      "url": "https://github.com/pluggcord-oss/angelic-updates/releases/download/v2.1-20002/angelic-2.1-20002-full.zip"
     }
   ],
   "release": {
-    "build_id": "2b6332290825aa",
+    "build_id": "4145970f630052",
     "changelog": [
-      "Angelic Upgrade 2.0.1"
+      "Angelic Upgrade 2.1",
+      "HVAC: палитра климата под обои темы 6.",
+      "Wallpaper: стабильный масштаб обоев при переходах темы 6.",
+      "Settings: Version Info показывает 2.0 [angelic-extensions]."
     ],
     "min_agent": 1,
     "models": [
       "M1DFL2_INTL"
     ],
     "previous_build_id": null,
-    "published_at": "2026-12-30T01:50:38Z",
-    "release_seq": 20001,
+    "published_at": "2026-12-30T03:07:55Z",
+    "release_seq": 20002,
     "train": "161",
-    "version": "2.0.1"
+    "version": "2.1"
   },
   "schema": 1
 }
